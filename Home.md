@@ -25,10 +25,10 @@ public:
 	// Setters
 	void setX(double);
 
-	// Methodes de surcharge
+	// Overloading methods
 	string __stringify__() const;
 
-	// Methodes
+	// Methods
 	void draw();
 
 
