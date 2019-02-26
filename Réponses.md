@@ -19,6 +19,8 @@ On a préféré cela à l'utilisation de tableaux, moins intuitifs et qu'en 3D (
 - Méthodes publiques
 - Méthodes statiques
 
+Voir la page
+
 > Quels droits d'accès ?
 
 Toutes les méthodes de surcharge et les paramètres du vecteur sont en privée (aucune raison pour que l'utilisateur veuille y accéder, sachant que l'on a surchargé les opérateurs).
