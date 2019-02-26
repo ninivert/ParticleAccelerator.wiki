@@ -31,8 +31,7 @@ public:
 	// Methods
 	void draw();
 
-
 private:
 	// Private methods and values 
-}
+};
 ```
