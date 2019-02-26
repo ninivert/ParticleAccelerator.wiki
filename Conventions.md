@@ -33,6 +33,7 @@ public:
 
 private:
 	// Private methods and values 
+	int N;
 
 	// Overloading methods
 	bool __eq__() const;
