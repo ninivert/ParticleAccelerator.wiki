@@ -25,9 +25,6 @@ public:
 	// Setters
 	void setX(double);
 
-	// Overloading methods
-	string __stringify__() const;
-
 	// Methods
 	void draw();
 
@@ -36,5 +33,8 @@ public:
 
 private:
 	// Private methods and values 
+
+	// Overloading methods
+	bool __eq__() const;
 };
 ```
