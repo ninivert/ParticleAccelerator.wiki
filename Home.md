@@ -31,6 +31,9 @@ public:
 	// Methods
 	void draw();
 
+	// Static methods
+	static double tripleProduct(Vector3D, Vector3D, Vector3D);
+
 private:
 	// Private methods and values 
 };
